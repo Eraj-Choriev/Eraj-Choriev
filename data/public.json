@@ -1,9 +1,9 @@
 {
   "owner": "Eraj-Choriev",
-  "updatedAt": "2026-11-22T14:46:26+05:00",
+  "updatedAt": "2026-11-23T15:46:21+05:00",
   "timezone": "Asia/Dushanbe",
-  "periodStart": "2026-08-31",
-  "periodEnd": "2026-11-22",
+  "periodStart": "2026-09-07",
+  "periodEnd": "2026-11-23",
   "projectCount": 16,
   "languageCount": 5,
   "demoCount": 3,
@@ -114,10 +114,6 @@
   ],
   "weeks": [
     {
-      "start": "2026-08-31",
-      "commits": 0
-    },
-    {
       "start": "2026-09-07",
       "commits": 0
     },
@@ -160,6 +156,10 @@
     {
       "start": "2026-11-16",
       "commits": 2
+    },
+    {
+      "start": "2026-11-23",
+      "commits": 0
     }
   ],
   "commitCount": 21,
